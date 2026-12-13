@@ -12,19 +12,19 @@ Open `site/index.html` in a browser. Nothing needs installing to use it.
   (website, social links, colours, image location) live in the `CONFIG` block at the top of the script.
 - `site/assets/` holds the logo and icon PNGs that signatures link to. Email apps load these images
   from the web each time an email is opened, so they are served from a version-pinned jsDelivr URL:
-  `https://cdn.jsdelivr.net/gh/justice48org/email-signature@<tag>/site/assets/`.
+  `https://cdn.jsdelivr.net/gh/Justice-48/j48-email-signature@<tag>/site/assets/`.
 - `scripts/build-assets.mjs` produces those PNGs from `src/logo-square.jpg` and version-pinned
   icon packages. PNG is used because Gmail and Outlook do not display SVG.
 
 ## Hosted page and SharePoint
 
-The generator is served by GitHub Pages at https://justice48org.github.io/email-signature/site/.
+The generator is served by GitHub Pages at https://justice-48.github.io/j48-email-signature/site/.
 
-To embed it on a SharePoint page, a site owner first adds `justice48org.github.io` under
+To embed it on a SharePoint page, a site owner first adds `justice-48.github.io` under
 **Site settings → HTML Field Security**. Then add an **Embed** web part with:
 
 ```html
-<iframe src="https://justice48org.github.io/email-signature/site/"
+<iframe src="https://justice-48.github.io/j48-email-signature/site/"
         allow="clipboard-write" width="100%" height="900" style="border:0"></iframe>
 ```
 
