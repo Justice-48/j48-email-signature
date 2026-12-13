@@ -1,1 +1,4 @@
 node_modules/
+
+# Machine-local Claude settings (j48-dotfiles links autoMemoryDirectory here)
+.claude/settings.local.json
